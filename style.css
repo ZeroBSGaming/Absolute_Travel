@@ -51,7 +51,7 @@ align-items: center;
 }
 
 main{
-    transition: 1s;
+    transition: 2s;
     transition: opacity 2s ease-in-out;
 }
 
@@ -118,3 +118,4 @@ transform: translateX(200%);
 @media only screen and (min-width: 1200px) {
 
 }
+
