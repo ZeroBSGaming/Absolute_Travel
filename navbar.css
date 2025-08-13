@@ -1,0 +1,73 @@
+.navbar {
+
+font-weight: bold;
+font-family: "Roboto";
+font-size: 2.5vw;
+padding-left: 5%;
+padding-right: 5%;
+}
+
+.list{
+    list-style: none;
+    display: inline-block;
+    margin-right: 10px;
+    
+}
+
+.navdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#nav-bar-bottom {
+background-size: cover;
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+font-weight: bold;
+font-family: "Roboto";
+font-size: 2.5vw;
+}
+
+a {
+color: #1c1c1c;
+}
+
+a:link {
+text-decoration: none;
+}
+
+a:hover {
+text-decoration: underline;
+}
+
+a {
+transition: all 0.1s ease-in-out;
+}
+
+a:hover {
+transform: scale(1.2);
+color: white;
+text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000, 0 0 30px #ff0000;
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+} 
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+} 
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+}

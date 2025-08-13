@@ -1,0 +1,119 @@
+.html, .body {
+  height: 100%;
+  margin: 0;
+}
+
+.body {
+background-image: url("image/sidebar.jpg");
+  background-size: cover;       /* Fill the entire screen */
+  background-position: center;  /* Keep it centered */
+  background-repeat: no-repeat; /* Prevent tiling */
+  background-attachment: fixed; /* Optional: stays fixed while scrolling */
+}
+
+.container-page{
+    width: 80%;
+    margin: auto;
+    height: 80%;
+    border: 0px solid black;
+    background-color: #379dfd;
+    background-image: linear-gradient(#F5B32F, #379dfd, #F5B32F);
+}
+
+.container-header{
+    width: 90%;
+    margin: auto;
+    height: 100%;
+    /* border: 2px solid black; */
+}
+
+.container-body{
+    width: 75%;
+    margin: auto;
+    height: 100%;
+    /* border: 2px solid black; */
+}
+
+.image-container{
+display: flex;
+justify-content: space-evenly;
+/* border: blue solid 3px; */
+}
+
+.image-container > div {
+/* border: red solid 3px; */
+width: 25%;
+margin: 0;
+justify-content: center;
+object-fit: contain;
+display: flex;
+align-items: center;
+}
+
+main{
+    transition: 1s;
+    transition: opacity 1s ease-in-out;
+}
+
+main.hidden{
+    opacity: 0;
+
+}
+
+.transition{
+position: fixed;
+top: 0;
+left: 100%;
+width: 100%;
+height: 100vh;
+background-image: url(image/background.jpg);
+z-index: 10;
+transition: 2s;
+}
+
+.transition.animate_in{
+transform: translateX(100%);
+}
+
+.transition.animate_out{
+transform: translateX(200%);
+}
+
+
+#header {
+    display: flex;
+    margin: 10px;
+    width: 100%;
+    align-content: center;
+    justify-content: center;
+}
+
+
+#header div {
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    float: center;
+
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+} 
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+} 
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+}
